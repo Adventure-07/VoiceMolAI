@@ -1,54 +1,30 @@
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
+*.so
 
-# Virtual Environments
-.venv/
-venv/
-env/
-ENV/
-
-# Conda
-.conda/
-
-# Environment variables
+# Conda / Virtual environments
 .env
-
-# Logs
-logs/
-*.log
-
-# Models
-models/
-*.gguf
-*.bin
-*.safetensors
-
-# Cache
-.cache/
-.pytest_cache/
-.mypy_cache/
+.venv/
+.envrc
 
 # IDE
 .vscode/
 .idea/
 
-# OS
+# Logs
+logs/
+*.log
+
+# PyMOL generated data
+*.cif
+*.pdb
+*.pse
+*.png
+
+# Testing cache
+.pytest_cache/
+
+# OS files
 .DS_Store
 Thumbs.db
-
-# PyMOL
-*.pse
-*.pml
-*.png
-*.jpg
-
-# Build
-dist/
-build/
-*.egg-info/
-
-# Temporary
-*.tmp
-*.bak
