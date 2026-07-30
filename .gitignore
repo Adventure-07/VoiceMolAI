@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Conda
+.conda/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Models
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyMOL
+*.pse
+*.pml
+*.png
+*.jpg
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Temporary
+*.tmp
+*.bak
