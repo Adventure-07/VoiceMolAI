@@ -9,19 +9,19 @@ from src.core.logger.logger import logger
 
 from src.pymol_engine.structure import StructureManager
 from src.pymol_engine.display import DisplayManager
+from src.pymol_engine.camera import CameraManager
 
 
 class PyMOLController:
     """
     Main controller for VoiceMol AI.
 
-    This class coordinates all PyMOL managers and provides
-    a single entry point for interacting with PyMOL.
+    Coordinates all PyMOL manager modules.
     """
 
     def __init__(self):
         logger.info("Initializing PyMOL Controller")
 
-        # Managers
         self.structure = StructureManager()
         self.display = DisplayManager()
+        self.camera = CameraManager()
